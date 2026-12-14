@@ -16,6 +16,20 @@ description=Toggle debug console display.
 patch=1,EE,00200148,word,24040001
 ```
 This code is how I confirmed the version and build date.
-Additionally, the Debug Console notifies us of a missing "FUSION.CFG" file. So the hunt is on.
+Additionally, the Debug Console notifies us of a missing "FUSION.CFG" file.
+
+FUSION.CFG is a fairly minimal config file only handling a few flags:
+
+ - SWAP_PAD_PORTS: Untested.
+ - RUMBLE_DEFAULT: Untested.
+ - MODE: A string compare is run for "test".
+
+ If we force the branch that boots the game into "test" we get a grey screen. Boot appears to hang, but the application is running at 60FPS.
+```
+[Force Test Mode]
+author=Switz0018
+description=Forces a branch for "test" mode.
+patch=0,EE,2015ECEC,extended,10000008
+```
 
 There is evidence, and symbols for some dev menu toggles. To be researched.
