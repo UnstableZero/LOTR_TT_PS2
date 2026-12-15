@@ -32,4 +32,6 @@ description=Forces a branch for "test" mode.
 patch=0,EE,2015ECEC,extended,10000008
 ```
 
-There is evidence, and symbols for some dev menu toggles. To be researched.
+There is evidence, and symbols for some dev menu toggles.
+Keyboard is required to activate toggles, tests, dev menu, dev overlay, etc. The getKey(and debounce) routines are stubbed out.
+The game polls PAD2, and uses custom button masks, but I intend to remap the keyboard to read PAD2 instead.
