@@ -7,5 +7,5 @@ patch=1,EE,00200148,word,24040001
 
 [Force Test Mode]
 author=Switz0018
-description=Force FUSION.CFG branch.
-dpatch=0,5,1,0,27BDFFE0,4,FFBF0010,8,7FB00000,C,0080802D,10,3C040036,BC,10000008 // needs to patch on recompile, as vblank is too late
+description=Forces a branch for "test" mode.
+patch=0,EE,2015ECEC,extended,10000008
