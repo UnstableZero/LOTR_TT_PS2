@@ -34,4 +34,4 @@ patch=0,EE,2015ECEC,extended,10000008
 
 There is evidence, and symbols for some dev menu toggles.
 Keyboard is required to activate toggles, tests, dev menu, dev overlay, etc. The getKey(and debounce) routines are stubbed out.
-The game polls PAD2, and uses custom button masks, but I intend to remap the keyboard to read PAD2 instead.
+The game polls PAD2, and uses custom button masks. Using a de-referenced libpad function I was able to add some reads to the buffer for PAD2. Used some examples from SLUS_20565 as that game has full keyboard support. Patched gates for keyboard checks and dev menu.
